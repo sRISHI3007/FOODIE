@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register | FOODIE CLOUD</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+    <div class="login-container">
+        <div class="login-box">
+
+            <h1>🍔 FOODIE CLOUD</h1>
+            <h2>Create Account</h2>
+            <p>Join FOODIE CLOUD today!</p>
+
+            {% with messages = get_flashed_messages() %}
+            {% for message in messages %}
+            <p>{{ message }}</p>
+            {% endfor %}
+            {% endwith %}
+
+            <form method="POST">
+
+                <input type="text" name="name" placeholder="Enter Your Name" required>
+
+                <input type="email" name="email" placeholder="Enter Email" required>
+
+                <input type="password" name="password" placeholder="Create Password (8 characters minimum)"
+                    minlength="8" required>
+
+                <button type="submit">Register</button>
+
+            </form>
+
+            <p>Already have an account?
+                <a href="/login">Login</a>
+            </p>
+
+            <a href="/">Back to Home</a>
+
+        </div>
+    </div>
+
+</body>
+
+</html>

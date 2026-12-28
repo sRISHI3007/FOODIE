@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout | FOODIE CLOUD</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+    <style>
+        body {
+            background: #fff9f4;
+        }
+
+        .checkout-container {
+            max-width: 850px;
+            margin: 50px auto;
+            padding: 30px;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+        }
+
+        .checkout-container h1 {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .checkout-container label {
+            display: block;
+            margin: 15px 0 8px;
+            font-weight: bold;
+        }
+
+        .checkout-container input,
+        .checkout-container textarea,
+        .checkout-container select {
+            width: 100%;
+            padding: 13px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            box-sizing: border-box;
+            font-size: 15px;
+        }
+
+        .checkout-container textarea {
+            min-height: 100px;
+            resize: vertical;
+        }
+
+        .order-summary {
+            background: #fff4ec;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 25px 0;
+        }
+
+        .place-order {
+            width: 100%;
+            padding: 15px;
+            background: #e85d1b;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 17px;
+            cursor: pointer;
+        }
+
+        .place-order:hover {
+            background: #cf4b10;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="logo">🍔 FOODIE CLOUD</div>
+
+        <nav>
+            <a href="{{ url_for('home') }}">Home</a>
+            <a href="{{ url_for('menu') }}">Food Menu</a>
+            <a href="{{ url_for('cart') }}">🛒 Cart</a>
+            <a href="{{ url_for('logout') }}">Logout</a>
+        </nav>
+    </header>
+
+    <div class="checkout-container">
+
+        <h1>Checkout 🛒</h1>
+
+        <form method="POST" action="{{ url_for('place_order') }}">
+
+            <label>Customer Name</label>
+            <input type="text" name="customer_name" placeholder="Enter your full name" required>
+
+            <label>Mobile Number</label>
+            <input type="tel" name="phone" pattern="[0-9]{10}" maxlength="10" placeholder="Enter 10 digit mobile number"
+                required>
+
+            <label>Delivery Address</label>
+            <textarea name="address" placeholder="Enter your complete delivery address" required></textarea>
+
+            <div class="order-summary">
+                <h3>Order Summary</h3>
+
+                {% for item in cart_items %}
+                <p>
+                    {{ item.food.name }} × {{ item.quantity }}
+                    - ₹{{ "%.2f"|format(item.subtotal) }}
+                </p>
+                {% endfor %}
+
+                <hr>
+
+                <h3>Total Amount: ₹{{ "%.2f"|format(total) }}</h3>
+            </div>
+
+            <label>Payment Method</label>
+
+            <select name="payment_method" required>
+                <option value="Cash on Delivery">
+                    Cash on Delivery
+                </option>
+            </select>
+
+            <br><br>
+
+            <button type="submit" class="place-order">
+                Place Order
+            </button>
+
+        </form>
+
+    </div>
+
+</body>
+
+</html>

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Successful | FOODIE CLOUD</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+    <style>
+        body {
+            background: #fff9f4;
+            font-family: Arial, sans-serif;
+        }
+
+        .success-card {
+            max-width: 650px;
+            margin: 80px auto;
+            padding: 40px;
+            background: white;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
+        }
+
+        .success-icon {
+            font-size: 75px;
+        }
+
+        .success-card h1 {
+            color: #28a745;
+        }
+
+        .success-card p {
+            color: #666;
+            line-height: 1.8;
+        }
+
+        .success-btn {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 14px 25px;
+            background: #e85d1b;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="success-card">
+
+        <div class="success-icon">✅</div>
+
+        <h1>Order Placed Successfully!</h1>
+
+        <p>Thank you for ordering with FOODIE CLOUD.</p>
+
+        <h3>Order ID: #{{ order.id }}</h3>
+
+        <p>
+            Customer: {{ order.customer_name }}<br>
+            Payment: {{ order.payment_method }}<br>
+            Total Amount: ₹{{ "%.2f"|format(order.total) }}<br>
+            Status: {{ order.status }}
+        </p>
+
+        <a href="{{ url_for('menu') }}" class="success-btn">
+            Continue Shopping
+        </a>
+
+        <br>
+
+        <a href="{{ url_for('home') }}" class="success-btn">
+            Back to Home
+        </a>
+
+    </div>
+
+</body>
+
+</html>

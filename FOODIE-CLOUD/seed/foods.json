@@ -1,0 +1,902 @@
+[
+    {
+        "id": 1,
+        "name": "Paneer Butter Masala",
+        "category": "Indian",
+        "price": 180,
+        "description": "Creamy paneer in tomato gravy",
+        "image_url": "/static/images/061-paneer-butter-masala.jpg",
+        "available": true
+    },
+    {
+        "id": 2,
+        "name": "Palak Paneer",
+        "category": "Indian",
+        "price": 170,
+        "description": "Paneer with fresh spinach",
+        "image_url": "/static/images/060-palak-paneer.jpg",
+        "available": true
+    },
+    {
+        "id": 3,
+        "name": "Chana Masala",
+        "category": "Indian",
+        "price": 130,
+        "description": "Chickpeas in spiced gravy",
+        "image_url": "/static/images/009-chana-masala.jpg",
+        "available": true
+    },
+    {
+        "id": 4,
+        "name": "Dal Tadka",
+        "category": "Indian",
+        "price": 120,
+        "description": "Yellow lentils with Indian tempering",
+        "image_url": "/static/images/029-dal-tadka.jpg",
+        "available": true
+    },
+    {
+        "id": 5,
+        "name": "Butter Naan",
+        "category": "Indian",
+        "price": 45,
+        "description": "Soft buttered naan",
+        "image_url": "/static/images/007-butter-naan.jpg",
+        "available": true
+    },
+    {
+        "id": 6,
+        "name": "Garlic Naan",
+        "category": "Indian",
+        "price": 55,
+        "description": "Garlic and herb naan",
+        "image_url": "/static/images/040-garlic-naan.jpg",
+        "available": true
+    },
+    {
+        "id": 7,
+        "name": "Tandoori Roti",
+        "category": "Indian",
+        "price": 35,
+        "description": "Whole-wheat tandoor bread",
+        "image_url": "/static/images/089-tandoori-roti.jpg",
+        "available": true
+    },
+    {
+        "id": 8,
+        "name": "Veg Korma",
+        "category": "Indian",
+        "price": 155,
+        "description": "Mixed vegetables in creamy gravy",
+        "image_url": "/static/images/096-veg-korma.jpg",
+        "available": true
+    },
+    {
+        "id": 9,
+        "name": "Aloo Gobi",
+        "category": "Indian",
+        "price": 125,
+        "description": "Potato and cauliflower curry",
+        "image_url": "/static/images/001-aloo-gobi.jpg",
+        "available": true
+    },
+    {
+        "id": 10,
+        "name": "Malai Kofta",
+        "category": "Indian",
+        "price": 185,
+        "description": "Vegetable dumplings in creamy gravy",
+        "image_url": "/static/images/051-malai-kofta.jpg",
+        "available": true
+    },
+    {
+        "id": 11,
+        "name": "Rajma Masala",
+        "category": "Indian",
+        "price": 135,
+        "description": "Kidney beans in Punjabi gravy",
+        "image_url": "/static/images/078-rajma-masala.jpg",
+        "available": true
+    },
+    {
+        "id": 12,
+        "name": "Kadai Paneer",
+        "category": "Indian",
+        "price": 185,
+        "description": "Paneer and capsicum kadai curry",
+        "image_url": "/static/images/048-kadai-paneer.jpg",
+        "available": true
+    },
+    {
+        "id": 13,
+        "name": "Mushroom Masala",
+        "category": "Indian",
+        "price": 165,
+        "description": "Mushrooms in onion tomato gravy",
+        "image_url": "/static/images/056-mushroom-masala.jpg",
+        "available": true
+    },
+    {
+        "id": 14,
+        "name": "Veg Manchurian",
+        "category": "Indian",
+        "price": 145,
+        "description": "Vegetable balls in Indo-Chinese sauce",
+        "image_url": "/static/images/097-veg-manchurian.jpg",
+        "available": true
+    },
+    {
+        "id": 15,
+        "name": "Gobi 65",
+        "category": "Indian",
+        "price": 130,
+        "description": "Crispy spiced cauliflower",
+        "image_url": "/static/images/041-gobi-65.jpg",
+        "available": true
+    },
+    {
+        "id": 16,
+        "name": "Samosa",
+        "category": "Indian",
+        "price": 35,
+        "description": "Crispy potato-filled pastry",
+        "image_url": "/static/images/083-samosa.jpg",
+        "available": true
+    },
+    {
+        "id": 17,
+        "name": "Pav Bhaji",
+        "category": "Indian",
+        "price": 110,
+        "description": "Spiced vegetables with buttered pav",
+        "image_url": "/static/images/066-pav-bhaji.jpg",
+        "available": true
+    },
+    {
+        "id": 18,
+        "name": "Aloo Paratha",
+        "category": "Indian",
+        "price": 90,
+        "description": "Potato-stuffed flatbread",
+        "image_url": "/static/images/002-aloo-paratha.jpg",
+        "available": true
+    },
+    {
+        "id": 19,
+        "name": "Puri Masala",
+        "category": "Indian",
+        "price": 85,
+        "description": "Puffed puris with potato curry",
+        "image_url": "/static/images/076-puri-masala.jpg",
+        "available": true
+    },
+    {
+        "id": 20,
+        "name": "Gujarati Thali",
+        "category": "Indian",
+        "price": 220,
+        "description": "Traditional Gujarati meal platter",
+        "image_url": "/static/images/043-gujarati-thali.jpg",
+        "available": true
+    },
+    {
+        "id": 21,
+        "name": "Veg Burger",
+        "category": "Fast Food",
+        "price": 110,
+        "description": "Vegetable patty burger",
+        "image_url": "/static/images/094-veg-burger.jpg",
+        "available": true
+    },
+    {
+        "id": 22,
+        "name": "Chicken Burger",
+        "category": "Fast Food",
+        "price": 155,
+        "description": "Chicken patty with fresh toppings",
+        "image_url": "/static/images/013-chicken-burger.jpg",
+        "available": true
+    },
+    {
+        "id": 23,
+        "name": "Cheese Burger",
+        "category": "Fast Food",
+        "price": 145,
+        "description": "Burger with melted cheese",
+        "image_url": "/static/images/010-cheese-burger.jpg",
+        "available": true
+    },
+    {
+        "id": 24,
+        "name": "Margherita Pizza",
+        "category": "Fast Food",
+        "price": 220,
+        "description": "Tomato basil and mozzarella pizza",
+        "image_url": "/static/images/053-margherita-pizza.jpg",
+        "available": true
+    },
+    {
+        "id": 25,
+        "name": "Farmhouse Pizza",
+        "category": "Fast Food",
+        "price": 285,
+        "description": "Pizza loaded with vegetables",
+        "image_url": "/static/images/034-farmhouse-pizza.jpg",
+        "available": true
+    },
+    {
+        "id": 26,
+        "name": "Pepperoni Pizza",
+        "category": "Fast Food",
+        "price": 320,
+        "description": "Pizza with pepperoni and cheese",
+        "image_url": "/static/images/067-pepperoni-pizza.jpg",
+        "available": true
+    },
+    {
+        "id": 27,
+        "name": "Veg Sandwich",
+        "category": "Fast Food",
+        "price": 95,
+        "description": "Toasted vegetable sandwich",
+        "image_url": "/static/images/099-veg-sandwich.jpg",
+        "available": true
+    },
+    {
+        "id": 28,
+        "name": "Grilled Cheese Sandwich",
+        "category": "Fast Food",
+        "price": 120,
+        "description": "Toasted bread with melted cheese",
+        "image_url": "/static/images/042-grilled-cheese-sandwich.jpg",
+        "available": true
+    },
+    {
+        "id": 29,
+        "name": "Chicken Sandwich",
+        "category": "Fast Food",
+        "price": 145,
+        "description": "Chicken sandwich with lettuce",
+        "image_url": "/static/images/017-chicken-sandwich.jpg",
+        "available": true
+    },
+    {
+        "id": 30,
+        "name": "French Fries",
+        "category": "Fast Food",
+        "price": 90,
+        "description": "Golden crispy potato fries",
+        "image_url": "/static/images/038-french-fries.jpg",
+        "available": true
+    },
+    {
+        "id": 31,
+        "name": "Peri Peri Fries",
+        "category": "Fast Food",
+        "price": 110,
+        "description": "Fries with peri peri seasoning",
+        "image_url": "/static/images/068-peri-peri-fries.jpg",
+        "available": true
+    },
+    {
+        "id": 32,
+        "name": "Paneer Wrap",
+        "category": "Fast Food",
+        "price": 140,
+        "description": "Wrap filled with spicy paneer",
+        "image_url": "/static/images/064-paneer-wrap.jpg",
+        "available": true
+    },
+    {
+        "id": 33,
+        "name": "Chicken Shawarma",
+        "category": "Fast Food",
+        "price": 160,
+        "description": "Chicken wrap with garlic sauce",
+        "image_url": "/static/images/018-chicken-shawarma.jpg",
+        "available": true
+    },
+    {
+        "id": 34,
+        "name": "Veg Momos",
+        "category": "Fast Food",
+        "price": 100,
+        "description": "Steamed vegetable dumplings",
+        "image_url": "/static/images/098-veg-momos.jpg",
+        "available": true
+    },
+    {
+        "id": 35,
+        "name": "Chicken Momos",
+        "category": "Fast Food",
+        "price": 130,
+        "description": "Steamed chicken dumplings",
+        "image_url": "/static/images/015-chicken-momos.jpg",
+        "available": true
+    },
+    {
+        "id": 36,
+        "name": "Hot Dog",
+        "category": "Fast Food",
+        "price": 135,
+        "description": "Sausage in a soft roll",
+        "image_url": "/static/images/088-tandoori-chicken.jpg",
+        "available": true
+    },
+    {
+        "id": 37,
+        "name": "Tacos",
+        "category": "Fast Food",
+        "price": 150,
+        "description": "Tacos with savoury filling",
+        "image_url": "/static/images/065-pani-puri.jpg",
+        "available": true
+    },
+    {
+        "id": 38,
+        "name": "Pasta Alfredo",
+        "category": "Fast Food",
+        "price": 190,
+        "description": "Pasta in creamy white sauce",
+        "image_url": "/static/images/062-paneer-noodles.jpg",
+        "available": true
+    },
+    {
+        "id": 39,
+        "name": "Pasta Arrabbiata",
+        "category": "Fast Food",
+        "price": 180,
+        "description": "Pasta in spicy tomato sauce",
+        "image_url": "/static/images/063-paneer-pulao.jpg",
+        "available": true
+    },
+    {
+        "id": 40,
+        "name": "Loaded Nachos",
+        "category": "Fast Food",
+        "price": 160,
+        "description": "Tortilla chips with cheese",
+        "image_url": "/static/images/004-bhel-puri.jpg",
+        "available": true
+    },
+    {
+        "id": 41,
+        "name": "Masala Dosa",
+        "category": "South Indian",
+        "price": 95,
+        "description": "Crispy dosa with potato masala",
+        "image_url": "/static/images/054-masala-dosa.jpg",
+        "available": true
+    },
+    {
+        "id": 42,
+        "name": "Plain Dosa",
+        "category": "South Indian",
+        "price": 70,
+        "description": "Crispy fermented rice crepe",
+        "image_url": "/static/images/070-plain-dosa.jpg",
+        "available": true
+    },
+    {
+        "id": 43,
+        "name": "Ghee Roast Dosa",
+        "category": "South Indian",
+        "price": 110,
+        "description": "Dosa roasted with ghee",
+        "image_url": "/static/images/059-onion-dosa.jpg",
+        "available": true
+    },
+    {
+        "id": 44,
+        "name": "Idli Sambar",
+        "category": "South Indian",
+        "price": 65,
+        "description": "Steamed rice cakes with sambar",
+        "image_url": "/static/images/047-idli.jpg",
+        "available": true
+    },
+    {
+        "id": 45,
+        "name": "Medu Vada",
+        "category": "South Indian",
+        "price": 60,
+        "description": "Crispy lentil doughnuts",
+        "image_url": "/static/images/093-vada.jpg",
+        "available": true
+    },
+    {
+        "id": 46,
+        "name": "Ven Pongal",
+        "category": "South Indian",
+        "price": 75,
+        "description": "Rice and lentils with pepper and ghee",
+        "image_url": "/static/images/071-pongal.jpg",
+        "available": true
+    },
+    {
+        "id": 47,
+        "name": "Onion Uttapam",
+        "category": "South Indian",
+        "price": 90,
+        "description": "Rice pancake topped with onion",
+        "image_url": "/static/images/092-uttapam.jpg",
+        "available": true
+    },
+    {
+        "id": 48,
+        "name": "Rava Dosa",
+        "category": "South Indian",
+        "price": 100,
+        "description": "Crispy semolina dosa",
+        "image_url": "/static/images/081-rava-dosa.jpg",
+        "available": true
+    },
+    {
+        "id": 49,
+        "name": "Pesarattu",
+        "category": "South Indian",
+        "price": 95,
+        "description": "Green gram dosa",
+        "image_url": "/static/images/069-pesarattu.jpg",
+        "available": true
+    },
+    {
+        "id": 50,
+        "name": "Appam with Stew",
+        "category": "South Indian",
+        "price": 130,
+        "description": "Appam with vegetable stew",
+        "image_url": "/static/images/003-appam.jpg",
+        "available": true
+    },
+    {
+        "id": 51,
+        "name": "Idiyappam",
+        "category": "South Indian",
+        "price": 85,
+        "description": "Steamed string hoppers",
+        "image_url": "/static/images/077-puttu.jpg",
+        "available": true
+    },
+    {
+        "id": 52,
+        "name": "Poori Masala",
+        "category": "South Indian",
+        "price": 85,
+        "description": "Puffed puris with potato curry",
+        "image_url": "/static/images/072-poori.jpg",
+        "available": true
+    },
+    {
+        "id": 53,
+        "name": "Curd Rice",
+        "category": "South Indian",
+        "price": 75,
+        "description": "Rice mixed with seasoned yogurt",
+        "image_url": "/static/images/027-curd-rice.jpg",
+        "available": true
+    },
+    {
+        "id": 54,
+        "name": "Lemon Rice",
+        "category": "South Indian",
+        "price": 80,
+        "description": "Rice tempered with lemon",
+        "image_url": "/static/images/050-lemon-rice.jpg",
+        "available": true
+    },
+    {
+        "id": 55,
+        "name": "Tamarind Rice",
+        "category": "South Indian",
+        "price": 80,
+        "description": "Tangy tamarind rice",
+        "image_url": "/static/images/087-tamarind-rice.jpg",
+        "available": true
+    },
+    {
+        "id": 56,
+        "name": "Coconut Rice",
+        "category": "South Indian",
+        "price": 85,
+        "description": "Rice tossed with coconut",
+        "image_url": "/static/images/024-coconut-rice.jpg",
+        "available": true
+    },
+    {
+        "id": 57,
+        "name": "Kothu Parotta",
+        "category": "South Indian",
+        "price": 130,
+        "description": "Shredded parotta with masala",
+        "image_url": "/static/images/055-mixed-rice.jpg",
+        "available": true
+    },
+    {
+        "id": 58,
+        "name": "Veg Meals",
+        "category": "South Indian",
+        "price": 150,
+        "description": "South Indian rice meal",
+        "image_url": "/static/images/100-vegetable-pulao.jpg",
+        "available": true
+    },
+    {
+        "id": 59,
+        "name": "Parotta with Salna",
+        "category": "South Indian",
+        "price": 100,
+        "description": "Layered flatbread with salna",
+        "image_url": "/static/images/022-chole-bhature.jpg",
+        "available": true
+    },
+    {
+        "id": 60,
+        "name": "Filter Coffee",
+        "category": "South Indian",
+        "price": 35,
+        "description": "South Indian filter coffee",
+        "image_url": "/static/images/025-cold-coffee.jpg",
+        "available": true
+    },
+    {
+        "id": 61,
+        "name": "Chicken Biryani",
+        "category": "Rice and Non-Veg",
+        "price": 210,
+        "description": "Aromatic rice cooked with chicken",
+        "image_url": "/static/images/012-chicken-biryani.jpg",
+        "available": true
+    },
+    {
+        "id": 62,
+        "name": "Mutton Biryani",
+        "category": "Rice and Non-Veg",
+        "price": 280,
+        "description": "Fragrant biryani with mutton",
+        "image_url": "/static/images/057-mutton-biryani.jpg",
+        "available": true
+    },
+    {
+        "id": 63,
+        "name": "Veg Biryani",
+        "category": "Rice and Non-Veg",
+        "price": 160,
+        "description": "Basmati rice with vegetables",
+        "image_url": "/static/images/005-biryani-veg.jpg",
+        "available": true
+    },
+    {
+        "id": 64,
+        "name": "Egg Biryani",
+        "category": "Rice and Non-Veg",
+        "price": 175,
+        "description": "Biryani rice with boiled egg",
+        "image_url": "/static/images/030-egg-biryani.jpg",
+        "available": true
+    },
+    {
+        "id": 65,
+        "name": "Chicken Fried Rice",
+        "category": "Rice and Non-Veg",
+        "price": 170,
+        "description": "Wok-tossed rice with chicken",
+        "image_url": "/static/images/014-chicken-fried-rice.jpg",
+        "available": true
+    },
+    {
+        "id": 66,
+        "name": "Veg Fried Rice",
+        "category": "Rice and Non-Veg",
+        "price": 135,
+        "description": "Wok-tossed vegetable rice",
+        "image_url": "/static/images/095-veg-fried-rice.jpg",
+        "available": true
+    },
+    {
+        "id": 67,
+        "name": "Egg Fried Rice",
+        "category": "Rice and Non-Veg",
+        "price": 150,
+        "description": "Fried rice with scrambled egg",
+        "image_url": "/static/images/032-egg-fried-rice.jpg",
+        "available": true
+    },
+    {
+        "id": 68,
+        "name": "Schezwan Fried Rice",
+        "category": "Rice and Non-Veg",
+        "price": 160,
+        "description": "Spicy Schezwan fried rice",
+        "image_url": "/static/images/084-schezwan-momos.jpg",
+        "available": true
+    },
+    {
+        "id": 69,
+        "name": "Chicken Noodles",
+        "category": "Rice and Non-Veg",
+        "price": 175,
+        "description": "Stir-fried noodles with chicken",
+        "image_url": "/static/images/016-chicken-noodles.jpg",
+        "available": true
+    },
+    {
+        "id": 70,
+        "name": "Veg Hakka Noodles",
+        "category": "Rice and Non-Veg",
+        "price": 140,
+        "description": "Hakka noodles with vegetables",
+        "image_url": "/static/images/045-hakka-noodles.jpg",
+        "available": true
+    },
+    {
+        "id": 71,
+        "name": "Fish Fry",
+        "category": "Rice and Non-Veg",
+        "price": 190,
+        "description": "Spiced shallow-fried fish",
+        "image_url": "/static/images/037-fish-fry.jpg",
+        "available": true
+    },
+    {
+        "id": 72,
+        "name": "Chicken 65",
+        "category": "Rice and Non-Veg",
+        "price": 180,
+        "description": "Spicy fried chicken bites",
+        "image_url": "/static/images/011-chicken-65.jpg",
+        "available": true
+    },
+    {
+        "id": 73,
+        "name": "Butter Chicken",
+        "category": "Rice and Non-Veg",
+        "price": 220,
+        "description": "Chicken in creamy tomato gravy",
+        "image_url": "/static/images/058-mutton-chukka.jpg",
+        "available": true
+    },
+    {
+        "id": 74,
+        "name": "Chicken Chettinad",
+        "category": "Rice and Non-Veg",
+        "price": 230,
+        "description": "Chicken with Chettinad spices",
+        "image_url": "/static/images/019-chicken-tikka.jpg",
+        "available": true
+    },
+    {
+        "id": 75,
+        "name": "Egg Curry",
+        "category": "Rice and Non-Veg",
+        "price": 130,
+        "description": "Eggs in onion tomato gravy",
+        "image_url": "/static/images/033-egg-masala.jpg",
+        "available": true
+    },
+    {
+        "id": 76,
+        "name": "Chocolate Brownie",
+        "category": "Desserts",
+        "price": 100,
+        "description": "Rich chocolate brownie",
+        "image_url": "/static/images/006-brownie.jpg",
+        "available": true
+    },
+    {
+        "id": 77,
+        "name": "Chocolate Cake",
+        "category": "Desserts",
+        "price": 125,
+        "description": "Moist chocolate layer cake",
+        "image_url": "/static/images/020-chocolate-cake.jpg",
+        "available": true
+    },
+    {
+        "id": 78,
+        "name": "Black Forest Cake",
+        "category": "Desserts",
+        "price": 140,
+        "description": "Chocolate cake with cream",
+        "image_url": "/static/images/052-mango-lassi.jpg",
+        "available": true
+    },
+    {
+        "id": 79,
+        "name": "Gulab Jamun",
+        "category": "Desserts",
+        "price": 70,
+        "description": "Milk dumplings in sugar syrup",
+        "image_url": "/static/images/044-gulab-jamun.jpg",
+        "available": true
+    },
+    {
+        "id": 80,
+        "name": "Rasmalai",
+        "category": "Desserts",
+        "price": 95,
+        "description": "Cheese patties in sweet milk",
+        "image_url": "/static/images/080-rasmalai.jpg",
+        "available": true
+    },
+    {
+        "id": 81,
+        "name": "Kheer",
+        "category": "Desserts",
+        "price": 80,
+        "description": "Creamy rice pudding",
+        "image_url": "/static/images/091-upma.jpg",
+        "available": true
+    },
+    {
+        "id": 82,
+        "name": "Carrot Halwa",
+        "category": "Desserts",
+        "price": 90,
+        "description": "Carrot dessert with ghee and nuts",
+        "image_url": "/static/images/008-carrot-halwa.jpg",
+        "available": true
+    },
+    {
+        "id": 83,
+        "name": "Vanilla Ice Cream",
+        "category": "Desserts",
+        "price": 75,
+        "description": "Vanilla ice cream scoops",
+        "image_url": "/static/images/046-ice-cream.jpg",
+        "available": true
+    },
+    {
+        "id": 84,
+        "name": "Chocolate Ice Cream",
+        "category": "Desserts",
+        "price": 85,
+        "description": "Chocolate ice cream scoops",
+        "image_url": "/static/images/021-chocolate-milkshake.jpg",
+        "available": true
+    },
+    {
+        "id": 85,
+        "name": "Mango Cheesecake",
+        "category": "Desserts",
+        "price": 150,
+        "description": "Cheesecake with mango",
+        "image_url": "/static/images/049-kadalai-curry.jpg",
+        "available": true
+    },
+    {
+        "id": 86,
+        "name": "Fruit Salad",
+        "category": "Desserts",
+        "price": 90,
+        "description": "Seasonal fruit bowl",
+        "image_url": "/static/images/023-churros.jpg",
+        "available": true
+    },
+    {
+        "id": 87,
+        "name": "Waffle",
+        "category": "Desserts",
+        "price": 130,
+        "description": "Crisp waffle with toppings",
+        "image_url": "/static/images/026-crab-masala.jpg",
+        "available": true
+    },
+    {
+        "id": 88,
+        "name": "Churros",
+        "category": "Desserts",
+        "price": 120,
+        "description": "Fried dough with cinnamon sugar",
+        "image_url": "/static/images/073-prawn-biryani.jpg",
+        "available": true
+    },
+    {
+        "id": 89,
+        "name": "Tiramisu",
+        "category": "Desserts",
+        "price": 170,
+        "description": "Coffee-flavoured Italian dessert",
+        "image_url": "/static/images/074-prawn-curry.jpg",
+        "available": true
+    },
+    {
+        "id": 90,
+        "name": "Payasam",
+        "category": "Desserts",
+        "price": 80,
+        "description": "Traditional sweet pudding",
+        "image_url": "/static/images/075-prawn-fry.jpg",
+        "available": true
+    },
+    {
+        "id": 91,
+        "name": "Mango Milkshake",
+        "category": "Drinks",
+        "price": 100,
+        "description": "Chilled mango milkshake",
+        "image_url": "/static/images/035-fish-biryani.jpg",
+        "available": true
+    },
+    {
+        "id": 92,
+        "name": "Chocolate Milkshake",
+        "category": "Drinks",
+        "price": 110,
+        "description": "Creamy chocolate milkshake",
+        "image_url": "/static/images/036-fish-curry.jpg",
+        "available": true
+    },
+    {
+        "id": 93,
+        "name": "Strawberry Milkshake",
+        "category": "Drinks",
+        "price": 110,
+        "description": "Strawberry milkshake",
+        "image_url": "/static/images/079-rasam.jpg",
+        "available": true
+    },
+    {
+        "id": 94,
+        "name": "Cold Coffee",
+        "category": "Drinks",
+        "price": 95,
+        "description": "Chilled coffee with milk",
+        "image_url": "/static/images/090-tomato-rice.jpg",
+        "available": true
+    },
+    {
+        "id": 95,
+        "name": "Fresh Lime Soda",
+        "category": "Drinks",
+        "price": 60,
+        "description": "Refreshing lime soda",
+        "image_url": "/static/images/086-steamed-momos.jpg",
+        "available": true
+    },
+    {
+        "id": 96,
+        "name": "Watermelon Juice",
+        "category": "Drinks",
+        "price": 75,
+        "description": "Fresh watermelon juice",
+        "image_url": "/static/images/082-sambar.jpg",
+        "available": true
+    },
+    {
+        "id": 97,
+        "name": "Orange Juice",
+        "category": "Drinks",
+        "price": 85,
+        "description": "Fresh orange juice",
+        "image_url": "/static/images/039-fried-momos.jpg",
+        "available": true
+    },
+    {
+        "id": 98,
+        "name": "Masala Chai",
+        "category": "Drinks",
+        "price": 35,
+        "description": "Indian spiced tea",
+        "image_url": "/static/images/028-dahi-puri.jpg",
+        "available": true
+    },
+    {
+        "id": 99,
+        "name": "Mango Lassi",
+        "category": "Drinks",
+        "price": 90,
+        "description": "Yogurt drink with mango",
+        "image_url": "/static/images/031-egg-dosa.jpg",
+        "available": true
+    },
+    {
+        "id": 100,
+        "name": "Iced Tea",
+        "category": "Drinks",
+        "price": 80,
+        "description": "Chilled lemon tea",
+        "image_url": "/static/images/085-sev-puri.jpg",
+        "available": true
+    }
+]
