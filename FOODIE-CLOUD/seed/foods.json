@@ -320,7 +320,7 @@
         "category": "Fast Food",
         "price": 135,
         "description": "Sausage in a soft roll",
-        "image_url": "/static/images/088-tandoori-chicken.jpg",
+        "image_url": "/static/images/013-chicken-burger.jpg",
         "available": true
     },
     {
@@ -347,7 +347,7 @@
         "category": "Fast Food",
         "price": 180,
         "description": "Pasta in spicy tomato sauce",
-        "image_url": "/static/images/063-paneer-pulao.jpg",
+        "image_url": "/static/images/045-hakka-noodles.jpg",
         "available": true
     },
     {
@@ -356,7 +356,7 @@
         "category": "Fast Food",
         "price": 160,
         "description": "Tortilla chips with cheese",
-        "image_url": "/static/images/004-bhel-puri.jpg",
+        "image_url": "/static/images/085-sev-puri.jpg",
         "available": true
     },
     {
@@ -608,7 +608,7 @@
         "category": "Rice and Non-Veg",
         "price": 160,
         "description": "Spicy Schezwan fried rice",
-        "image_url": "/static/images/084-schezwan-momos.jpg",
+        "image_url": "/static/images/090-tomato-rice.jpg",
         "available": true
     },
     {
@@ -653,7 +653,7 @@
         "category": "Rice and Non-Veg",
         "price": 220,
         "description": "Chicken in creamy tomato gravy",
-        "image_url": "/static/images/058-mutton-chukka.jpg",
+        "image_url": "/static/images/019-chicken-tikka.jpg",
         "available": true
     },
     {
@@ -662,7 +662,7 @@
         "category": "Rice and Non-Veg",
         "price": 230,
         "description": "Chicken with Chettinad spices",
-        "image_url": "/static/images/019-chicken-tikka.jpg",
+        "image_url": "/static/images/058-mutton-chukka.jpg",
         "available": true
     },
     {
@@ -698,7 +698,7 @@
         "category": "Desserts",
         "price": 140,
         "description": "Chocolate cake with cream",
-        "image_url": "/static/images/052-mango-lassi.jpg",
+        "image_url": "/static/images/020-chocolate-cake.jpg",
         "available": true
     },
     {
@@ -725,7 +725,7 @@
         "category": "Desserts",
         "price": 80,
         "description": "Creamy rice pudding",
-        "image_url": "/static/images/091-upma.jpg",
+        "image_url": "/static/images/080-rasmalai.jpg",
         "available": true
     },
     {
@@ -752,7 +752,7 @@
         "category": "Desserts",
         "price": 85,
         "description": "Chocolate ice cream scoops",
-        "image_url": "/static/images/021-chocolate-milkshake.jpg",
+        "image_url": "/static/images/046-ice-cream.jpg",
         "available": true
     },
     {
@@ -761,7 +761,7 @@
         "category": "Desserts",
         "price": 150,
         "description": "Cheesecake with mango",
-        "image_url": "/static/images/049-kadalai-curry.jpg",
+        "image_url": "/static/images/020-chocolate-cake.jpg",
         "available": true
     },
     {
@@ -770,7 +770,7 @@
         "category": "Desserts",
         "price": 90,
         "description": "Seasonal fruit bowl",
-        "image_url": "/static/images/023-churros.jpg",
+        "image_url": "/static/images/028-dahi-puri.jpg",
         "available": true
     },
     {
@@ -779,7 +779,7 @@
         "category": "Desserts",
         "price": 130,
         "description": "Crisp waffle with toppings",
-        "image_url": "/static/images/026-crab-masala.jpg",
+        "image_url": "/static/images/023-churros.jpg",
         "available": true
     },
     {
@@ -788,7 +788,7 @@
         "category": "Desserts",
         "price": 120,
         "description": "Fried dough with cinnamon sugar",
-        "image_url": "/static/images/073-prawn-biryani.jpg",
+        "image_url": "/static/images/023-churros.jpg",
         "available": true
     },
     {
@@ -797,7 +797,7 @@
         "category": "Desserts",
         "price": 170,
         "description": "Coffee-flavoured Italian dessert",
-        "image_url": "/static/images/074-prawn-curry.jpg",
+        "image_url": "/static/images/006-brownie.jpg",
         "available": true
     },
     {
@@ -806,7 +806,7 @@
         "category": "Desserts",
         "price": 80,
         "description": "Traditional sweet pudding",
-        "image_url": "/static/images/075-prawn-fry.jpg",
+        "image_url": "/static/images/080-rasmalai.jpg",
         "available": true
     },
     {
@@ -815,7 +815,7 @@
         "category": "Drinks",
         "price": 100,
         "description": "Chilled mango milkshake",
-        "image_url": "/static/images/035-fish-biryani.jpg",
+        "image_url": "/static/images/052-mango-lassi.jpg",
         "available": true
     },
     {
@@ -824,7 +824,7 @@
         "category": "Drinks",
         "price": 110,
         "description": "Creamy chocolate milkshake",
-        "image_url": "/static/images/036-fish-curry.jpg",
+        "image_url": "/static/images/021-chocolate-milkshake.jpg",
         "available": true
     },
     {
@@ -833,7 +833,7 @@
         "category": "Drinks",
         "price": 110,
         "description": "Strawberry milkshake",
-        "image_url": "/static/images/079-rasam.jpg",
+        "image_url": "/static/images/021-chocolate-milkshake.jpg",
         "available": true
     },
     {
@@ -842,7 +842,7 @@
         "category": "Drinks",
         "price": 95,
         "description": "Chilled coffee with milk",
-        "image_url": "/static/images/090-tomato-rice.jpg",
+        "image_url": "/static/images/025-cold-coffee.jpg",
         "available": true
     },
     {
@@ -851,7 +851,7 @@
         "category": "Drinks",
         "price": 60,
         "description": "Refreshing lime soda",
-        "image_url": "/static/images/086-steamed-momos.jpg",
+        "image_url": "/static/images/025-cold-coffee.jpg",
         "available": true
     },
     {
@@ -860,7 +860,7 @@
         "category": "Drinks",
         "price": 75,
         "description": "Fresh watermelon juice",
-        "image_url": "/static/images/082-sambar.jpg",
+        "image_url": "/static/images/052-mango-lassi.jpg",
         "available": true
     },
     {
@@ -869,7 +869,7 @@
         "category": "Drinks",
         "price": 85,
         "description": "Fresh orange juice",
-        "image_url": "/static/images/039-fried-momos.jpg",
+        "image_url": "/static/images/021-chocolate-milkshake.jpg",
         "available": true
     },
     {
@@ -878,7 +878,7 @@
         "category": "Drinks",
         "price": 35,
         "description": "Indian spiced tea",
-        "image_url": "/static/images/028-dahi-puri.jpg",
+        "image_url": "/static/images/025-cold-coffee.jpg",
         "available": true
     },
     {
@@ -887,7 +887,7 @@
         "category": "Drinks",
         "price": 90,
         "description": "Yogurt drink with mango",
-        "image_url": "/static/images/031-egg-dosa.jpg",
+        "image_url": "/static/images/052-mango-lassi.jpg",
         "available": true
     },
     {
@@ -896,7 +896,7 @@
         "category": "Drinks",
         "price": 80,
         "description": "Chilled lemon tea",
-        "image_url": "/static/images/085-sev-puri.jpg",
+        "image_url": "/static/images/025-cold-coffee.jpg",
         "available": true
     }
 ]
