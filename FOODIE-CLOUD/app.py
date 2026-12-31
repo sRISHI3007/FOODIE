@@ -1,5 +1,6 @@
 import json
 import os
+from functools import wraps
 
 import mysql.connector
 from mysql.connector import IntegrityError
@@ -88,8 +89,8 @@ def register():
             conn = get_db()
             cursor = conn.cursor()
             cursor.execute(
-                "INSERT INTO users (name, email, password) VALUES (%s, %s, %s)",
-                (name, email, generate_password_hash(password)),
+                "INSERT INTO users (name, email, password, role) VALUES (%s, %s, %s, %s)",
+                (name, email, generate_password_hash(password), "customer"),
             )
             conn.commit()
             flash("Registration successful! Please login.")
@@ -136,6 +137,8 @@ def login():
             session["user_name"] = user["name"]
             session["user_role"] = user.get("role", "customer")
             flash("Login successful!")
+            if session["user_role"] == "admin":
+                return redirect(url_for("admin_dashboard"))
             return redirect(url_for("home"))
         flash("Invalid email or password.")
 
@@ -315,6 +318,126 @@ def place_order():
     session["cart"] = {}
     session.modified = True
     return redirect(url_for("order_success", order_id=order_id))
+
+
+# -----------------------------------------------------------------------------
+# ADMIN AREA
+# Only users whose database role is exactly "admin" can access these routes.
+# -----------------------------------------------------------------------------
+def admin_required(view_function):
+    @wraps(view_function)
+    def wrapped_view(*args, **kwargs):
+        if "user_id" not in session:
+            flash("Please login to access the admin panel.")
+            return redirect(url_for("login"))
+        if session.get("user_role") != "admin":
+            flash("You do not have permission to access the admin panel.")
+            return redirect(url_for("home"))
+        return view_function(*args, **kwargs)
+    return wrapped_view
+
+
+@app.route("/admin")
+@admin_required
+def admin_dashboard():
+    conn = None
+    cursor = None
+    try:
+        conn = get_db()
+        cursor = conn.cursor(dictionary=True)
+
+        cursor.execute("SELECT COUNT(*) AS total_orders FROM orders")
+        total_orders = cursor.fetchone()["total_orders"]
+
+        cursor.execute("SELECT COUNT(*) AS total_customers FROM users WHERE role = %s", ("customer",))
+        total_customers = cursor.fetchone()["total_customers"]
+
+        cursor.execute("SELECT COALESCE(SUM(total), 0) AS total_revenue FROM orders")
+        total_revenue = cursor.fetchone()["total_revenue"]
+
+        cursor.execute(
+            "SELECT status, COUNT(*) AS count FROM orders GROUP BY status ORDER BY status"
+        )
+        order_statuses = cursor.fetchall()
+
+        cursor.execute(
+            """SELECT id, customer_name, phone, total, status, created_at
+               FROM orders ORDER BY id DESC LIMIT 10"""
+        )
+        recent_orders = cursor.fetchall()
+
+        # The items column stores a JSON array for each order.
+        cursor.execute("SELECT items FROM orders")
+        food_counts = {}
+        for record in cursor.fetchall():
+            try:
+                items = record.get("items") or []
+                if isinstance(items, str):
+                    items = json.loads(items)
+                for item in items:
+                    food_name = item.get("name", "Unknown item")
+                    food_counts[food_name] = food_counts.get(food_name, 0) + int(item.get("quantity", 1))
+            except (TypeError, ValueError, AttributeError, json.JSONDecodeError):
+                app.logger.warning("Skipped an order with invalid items JSON")
+
+        popular_foods = sorted(
+            food_counts.items(), key=lambda entry: entry[1], reverse=True
+        )[:5]
+
+        return render_template(
+            "admin_dashboard.html",
+            total_orders=total_orders,
+            total_customers=total_customers,
+            total_revenue=total_revenue,
+            order_statuses=order_statuses,
+            recent_orders=recent_orders,
+            popular_foods=popular_foods,
+        )
+    except mysql.connector.Error:
+        app.logger.exception("Unable to load admin dashboard")
+        flash("Unable to load dashboard data. Please try again.")
+        return redirect(url_for("home"))
+    finally:
+        if cursor:
+            cursor.close()
+        if conn and conn.is_connected():
+            conn.close()
+
+
+@app.route("/admin/orders/<int:order_id>/status", methods=["POST"])
+@admin_required
+def admin_update_order_status(order_id):
+    new_status = request.form.get("status", "").strip()
+    allowed_statuses = {"Pending", "Processing", "Delivered", "Cancelled"}
+    if new_status not in allowed_statuses:
+        flash("Invalid order status.")
+        return redirect(url_for("admin_dashboard"))
+
+    conn = None
+    cursor = None
+    try:
+        conn = get_db()
+        cursor = conn.cursor()
+        cursor.execute(
+            "UPDATE orders SET status = %s WHERE id = %s",
+            (new_status, order_id),
+        )
+        if cursor.rowcount == 0:
+            flash("Order not found or status unchanged.")
+        else:
+            conn.commit()
+            flash(f"Order #{order_id} status updated to {new_status}.")
+    except mysql.connector.Error:
+        if conn and conn.is_connected():
+            conn.rollback()
+        app.logger.exception("Unable to update order status")
+        flash("Unable to update order status. Please try again.")
+    finally:
+        if cursor:
+            cursor.close()
+        if conn and conn.is_connected():
+            conn.close()
+    return redirect(url_for("admin_dashboard"))
 
 
 @app.route("/logout")
